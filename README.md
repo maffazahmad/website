@@ -1,4 +1,4 @@
-fscczzdadsdgfaerfdswxvdcwecx54eswhfdsgfweewweqfzcxcasdszx# Getting Started with Create React App
+fscczzdadsdadsgfaerfdswxvdcwecx54eswhfdsgfweewweqfzcxcasdszx# Getting Started with Create React App
 fd
 <<<<<<< HEAD
 Thissss project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
